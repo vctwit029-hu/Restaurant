@@ -31,3 +31,132 @@
 @media(max-width:1000px){.nav{gap:17px}.section{padding:90px 8%}.thali-builder{padding:85px 7%;gap:5%}.dish-feature-image{height:410px}.region-stage{gap:4%}.region-copy{padding-right:2%}}
 @media(max-width:700px){html{scroll-padding-top:74px}.topline{font-size:6px;letter-spacing:1px;padding:0 5%;height:25px}.topline span:last-child{display:none}.header{height:74px;padding:0 6%}.monogram{width:37px;height:37px}.brand-name{font-size:9px}.brand-name small{font-size:6px}.menu-toggle{display:flex;flex-direction:column;gap:5px;background:none;border:0;padding:10px}.menu-toggle i{display:block;width:23px;height:1px;background:#4a2528}.nav{display:none;position:absolute;top:74px;left:0;right:0;padding:18px 7% 24px;background:var(--paper);box-shadow:0 15px 20px #0001;flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:13px 0;border-bottom:1px solid #e6d8ca}.nav .nav-book{text-align:center;margin-top:12px;padding:14px}.hero{height:690px;min-height:0}.hero-backdrop{background-position:57% center}.hero-vignette{background:linear-gradient(90deg,rgba(37,4,9,.86),rgba(49,5,11,.28)),linear-gradient(0deg,rgba(25,3,6,.6),transparent 50%)}.hero-copy{left:7%;right:7%;top:47%}.hero h1{font-size:clamp(54px,13vw,76px)}.hero-sub{font-size:11px;max-width:350px}.hero-ctas{align-items:flex-start;flex-direction:column;gap:19px}.hero-stamp{width:82px;height:82px;right:7%;top:8%}.hero-stamp>span{font-size:25px}.hero-stamp small{font-size:5px}.hero-bottom{left:7%;right:7%;font-size:6px}.hero-bottom>span:last-child{display:none}.section{padding:70px 7%}.section-label{font-size:6px;gap:10px}.manifesto-grid{grid-template-columns:1fr;gap:25px;padding:43px 0}.manifesto h2,.regions h2,.feast h2,.thali-intro h2,.reservation h2{font-size:49px}.manifesto-text .big-copy{font-size:17px}.wide-story-image{height:290px}.image-overlay-caption{font-size:5px;padding:13px}.regions-heading,.feast-heading{display:block;margin:40px 0 30px}.regions-heading>p,.feast-heading>p{margin-top:20px}.region-explorer{padding:14px}.region-tabs{gap:0;justify-content:space-between}.region-tab{font-size:7px}.region-tab span{font-size:13px;padding-left:4px}.region-stage{grid-template-columns:1fr;gap:12px;padding-top:17px}.region-photo{height:250px}.region-copy{padding:10px 3% 5px}.region-copy h3{font-size:36px;margin:14px 0 8px}.region-copy>p{font-size:9px}.region-controls{margin-top:20px}.kitchen-film{height:550px}.kitchen-image{background-position:58% center}.kitchen-copy{left:7%;right:7%}.kitchen-copy h2,.dining-content h2{font-size:45px}.kitchen-side-note{right:4%;bottom:25px;font-size:6px}.dish-showcase{grid-template-columns:1fr;gap:25px;margin-top:30px}.dish-feature-image{height:330px}.dish-feature-info{padding:18px 0}.dish-feature-info h3{font-size:34px}.dish-row{grid-template-columns:75px 1fr auto;gap:10px;padding:13px 0}.dish-row img{width:75px;height:75px}.dish-row h3{font-size:14px}.dish-row p{font-size:7px}.dish-row span{font-size:6px}.dish-row b{font-size:9px}.menu-bottom>span{font-size:6px}.thali-builder{grid-template-columns:1fr;padding:70px 7%;gap:30px}.thali-intro{position:static}.thali-intro>p:not(.eyebrow){max-width:350px}.thali-total{max-width:none}.thali-builder-panel{padding:20px 16px}.thali-plate{width:min(275px,75vw)}.thali-options{gap:18px 12px}.thali-group h4{font-size:13px}.thali-group label{font-size:7px}.dining-room{height:560px}.dining-image img{object-position:60% center}.dining-overlay{background:linear-gradient(90deg,rgba(39,5,10,.83),rgba(39,5,10,.22)),linear-gradient(0deg,rgba(32,4,8,.4),transparent)}.dining-content{left:7%;right:7%}.dining-caption{right:7%;font-size:6px}.reservation{grid-template-columns:1fr;gap:35px}.booking-card{padding:25px 18px}.form-grid{gap:0 12px}.form-grid label{font-size:7px}.visit{grid-template-columns:1fr}.visit-photo{min-height:270px;height:270px}.visit-panel{padding:55px 8%}.visit-links{margin-top:30px}.footer{padding:25px 7%;gap:18px;flex-wrap:wrap}.footer .brand{width:100%}.footer-motto,.footer>span:last-child{font-size:6px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+/* ── Editorial refinement pass: typography, rhythm, depth and interaction ── */
+:root{
+  --wine:#5b0711;--red:#7d101c;--red2:#991b28;--oxblood:#28040a;
+  --paper:#faf6f0;--cream:#f0e5d8;--gold:#c7a276;--ink:#211719;
+  --muted:#786b65;--serif:'Playfair Display',Georgia,serif;
+  --sans:'DM Sans',Arial,sans-serif;
+}
+::selection{background:#7d101c;color:#fff8ef}
+:focus-visible{outline:2px solid #bd8e5e;outline-offset:4px}
+body{font-size:14px;letter-spacing:.005em}
+.topline{height:31px;font-size:8px;letter-spacing:2.15px}
+.header{height:88px;padding-inline:7%;box-shadow:0 5px 24px rgba(44,10,14,.035)}
+.brand{gap:14px}.monogram{width:47px;height:47px;font-size:24px}
+.brand-name{font-size:11px;letter-spacing:2.5px}.brand-name small{font-size:7px;letter-spacing:2.3px}
+.nav{gap:clamp(18px,2.5vw,38px);font-size:10px}
+.nav>a:not(.nav-book){position:relative;padding-block:10px}
+.nav>a:not(.nav-book):after{content:"";position:absolute;left:0;right:100%;bottom:3px;height:1px;background:var(--gold);transition:right .3s ease}
+.nav>a:not(.nav-book):hover:after{right:0}
+.nav-book{padding:15px 20px;letter-spacing:.6px;transition:background .25s,transform .25s}
+.nav-book:hover{background:var(--oxblood);transform:translateY(-2px)}
+.hero{min-height:660px;height:min(830px,calc(100svh - 119px))}
+.hero-backdrop{background-position:center 57%;filter:saturate(.72) contrast(1.04)}
+.hero-vignette{background:linear-gradient(90deg,rgba(28,3,8,.92) 0%,rgba(40,4,10,.72) 43%,rgba(35,4,8,.12) 100%),linear-gradient(0deg,rgba(25,3,6,.72),transparent 52%)}
+.hero-copy{left:11%;max-width:720px}
+.hero h1{font-size:clamp(66px,8.1vw,116px);line-height:.94;letter-spacing:-3.5px;margin:31px 0 25px}
+.hero-sub{font-size:13px;line-height:1.95;max-width:455px;color:#f0e2d6}
+.eyebrow{font-size:9px;letter-spacing:2.5px}
+.gold-button{padding:18px 24px;font-size:10px;letter-spacing:.65px;box-shadow:0 8px 24px rgba(28,4,8,.12)}
+.gold-button:hover{box-shadow:0 12px 30px rgba(28,4,8,.2)}
+.hero-stamp{width:142px;height:142px;border-color:rgba(225,190,147,.62)}
+.hero-bottom{font-size:8px;letter-spacing:1.8px}
+.section{padding:clamp(88px,9vw,132px) 10%}
+.section-label{font-size:8px;letter-spacing:1.5px;color:#8c6556}
+.section-label>i{height:1px;background:#d9c6b4;flex:1;max-width:110px}
+.manifesto-grid{padding:64px 0 72px;gap:10%}
+.manifesto h2,.regions h2,.feast h2,.thali-intro h2,.reservation h2{font-size:clamp(54px,5.6vw,76px);line-height:1.02;letter-spacing:-1.8px}
+.manifesto-text .big-copy{font-size:clamp(19px,2vw,25px);line-height:1.55}
+.manifesto-text>p:not(.big-copy),.regions-heading>p,.feast-heading>p{font-size:12px;line-height:2.05;color:#74655e}
+.wide-story-image{height:clamp(350px,43vw,570px);box-shadow:0 24px 60px rgba(55,22,18,.12)}
+.wide-story-image img{transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.wide-story-image:hover img{transform:scale(1.035)}
+.image-overlay-caption{font-size:8px;letter-spacing:1.8px;padding:24px 28px}
+.regions-heading,.feast-heading{margin:55px 0 42px}
+.regions-heading>p,.feast-heading>p{max-width:350px}
+.region-explorer{padding:24px;background:#f4ece3;border:1px solid #e4d5c7;box-shadow:0 20px 55px rgba(54,20,19,.055)}
+.region-tabs{border-bottom-color:#d9c7b7}
+.region-tab{font-size:9px;letter-spacing:1.2px;padding:14px 10px}
+.region-tab span{font-size:16px}
+.region-stage{padding-top:26px;gap:6%}
+.region-photo{height:clamp(330px,35vw,470px)}
+.region-photo img{transition:opacity .25s,transform .8s}
+.region-photo:hover img{transform:scale(1.025)}
+.region-copy h3{font-size:clamp(35px,4vw,53px);line-height:1.08}
+.region-copy>p{font-size:11px;line-height:2}
+.region-dishes span{font-size:8px;padding:9px 12px}
+.kitchen-film{height:clamp(540px,60vw,720px)}
+.kitchen-image{filter:saturate(.76) contrast(1.05)}
+.kitchen-copy{max-width:650px}
+.kitchen-copy h2,.dining-content h2{font-size:clamp(48px,5.8vw,78px);line-height:1.02;letter-spacing:-1.5px}
+.kitchen-copy>p:not(.eyebrow),.dining-content>p:not(.eyebrow){font-size:12px;line-height:2;max-width:420px}
+.dish-showcase{gap:7%}
+.dish-feature-image{height:clamp(390px,44vw,570px);box-shadow:0 20px 50px rgba(49,14,15,.11)}
+.dish-feature-image img,.dish-row img{transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s}
+.dish-feature:hover .dish-feature-image img,.dish-row:hover img{transform:scale(1.045);filter:saturate(1)}
+.dish-feature-info{padding:25px 0}
+.dish-feature-info h3{font-size:clamp(36px,4vw,52px);line-height:1.02}
+.dish-feature-info p{font-size:11px;line-height:1.9}
+.dish-row{grid-template-columns:112px 1fr auto;gap:18px;padding:20px 0}
+.dish-row img{width:112px;height:98px}
+.dish-row h3{font-size:19px}
+.dish-row p{font-size:9px}
+.dish-row span{font-size:8px;letter-spacing:1.5px}
+.dish-row b{font-size:17px}
+.thali-builder{padding-block:clamp(85px,9vw,125px);background:radial-gradient(ellipse at 80% 20%,#74121e 0%,#4b0710 52%,#33050b 100%)}
+.thali-builder-panel{box-shadow:0 25px 70px rgba(20,2,6,.22);border:1px solid rgba(221,190,155,.35)}
+.thali-plate{box-shadow:0 18px 35px rgba(40,19,10,.18),inset 0 0 0 2px #b98f6a}
+.thali-group label{font-size:9px;padding:11px 0}
+.thali-group h4{font-size:17px}
+.dining-room{height:clamp(540px,58vw,700px)}
+.dining-image img{filter:saturate(.68) contrast(1.06);transition:transform 1.2s}
+.dining-room:hover .dining-image img{transform:scale(1.025)}
+.reservation{background:#f0e5d9;gap:9%}
+.reservation-copy>p{font-size:12px;line-height:2.05}
+.booking-card{padding:clamp(25px,3vw,42px);box-shadow:0 22px 65px rgba(65,24,23,.08);border-color:#e2d0bf}
+.booking-heading{font-size:9px;letter-spacing:2px}
+.form-grid label{font-size:9px}
+.form-grid input,.form-grid select,.form-grid textarea{font-size:12px;padding:12px 0}
+.form-grid input::placeholder,.form-grid textarea::placeholder{color:#aa9a8e}
+.form-note{font-size:9px}
+.visit{min-height:530px}
+.visit-photo{min-height:530px;overflow:hidden}
+.visit-photo img{transition:transform 1.2s;filter:saturate(.72)}
+.visit:hover .visit-photo img{transform:scale(1.035)}
+.visit-panel{padding:clamp(55px,7vw,95px) 13%}
+.visit-panel>p:not(.eyebrow){font-size:12px;line-height:2}
+.footer{min-height:120px;padding-inline:7%}
+.footer-motto,.footer>span:last-child{font-size:8px;letter-spacing:1.8px}
+.reveal{transform:translateY(32px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+@media(max-width:1000px){
+ .header{padding-inline:5%}.nav{gap:15px}.nav-book{padding:13px 14px}
+ .hero-copy{left:8%}.section{padding-inline:8%}
+}
+@media(max-width:700px){
+ .topline{height:27px}.header{height:74px}.hero{height:720px;min-height:0}
+ .hero-copy{left:7%;right:7%;top:49%}.hero h1{font-size:clamp(57px,13.5vw,78px);letter-spacing:-2px}
+ .hero-sub{font-size:12px;max-width:340px}.hero-stamp{width:90px;height:90px}
+ .section{padding:76px 7%}.section-label{font-size:6px;letter-spacing:1px}
+ .manifesto h2,.regions h2,.feast h2,.thali-intro h2,.reservation h2{font-size:clamp(48px,12vw,60px)}
+ .manifesto-grid{padding:42px 0 48px}.manifesto-text .big-copy{font-size:19px}
+ .wide-story-image{height:310px}.regions-heading,.feast-heading{margin:38px 0 28px}
+ .region-explorer{padding:15px}.region-photo{height:260px}
+ .region-copy h3{font-size:38px}.region-copy>p{font-size:10px}
+ .kitchen-film{height:570px}.kitchen-copy h2,.dining-content h2{font-size:clamp(43px,10vw,55px)}
+ .dish-feature-image{height:340px}.dish-feature-info h3{font-size:38px}
+ .dish-row{grid-template-columns:78px 1fr auto;gap:11px;padding:15px 0}
+ .dish-row img{width:78px;height:78px}.dish-row h3{font-size:15px}.dish-row p{font-size:7px}.dish-row b{font-size:10px}
+ .thali-builder{padding:76px 7%}.thali-builder-panel{padding:20px 16px}
+ .thali-group h4{font-size:14px}.thali-group label{font-size:8px}
+ .dining-room{height:560px}.reservation{gap:30px}.booking-card{padding:24px 18px}
+ .form-grid label{font-size:8px}.form-grid input,.form-grid select,.form-grid textarea{font-size:11px}
+ .visit{min-height:0}.visit-photo{height:290px;min-height:290px}
+ .visit-panel{padding:58px 8%}.footer{min-height:150px}
+ .footer-motto,.footer>span:last-child{font-size:6px}
+}
+@media(prefers-reduced-motion:reduce){
+ .wide-story-image img,.dish-feature-image img,.dish-row img,.dining-image img,.visit-photo img{transition:none}
+}
