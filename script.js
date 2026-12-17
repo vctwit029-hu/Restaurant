@@ -13,6 +13,26 @@ $$('.nav a').forEach(link => link.addEventListener('click', () => {
   menuToggle?.setAttribute('aria-expanded', 'false');
 }));
 
+
+
+// Polished mobile navigation behaviour: close on Escape and outside interaction.
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && nav?.classList.contains('open')) {
+    nav.classList.remove('open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    menuToggle?.setAttribute('aria-label', 'Open menu');
+    menuToggle?.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (!nav?.classList.contains('open')) return;
+  if (!nav.contains(event.target) && !menuToggle?.contains(event.target)) {
+    nav.classList.remove('open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    menuToggle?.setAttribute('aria-label', 'Open menu');
+  }
+});
+
 // Scroll progress and gentle cinematic depth movement.
 const progress = $('.scroll-progress');
 const parallaxItems = $$('[data-parallax]');
