@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#151a16" />
+  <meta name="description" content="The Royal Kitchen — soulful Indian food, timeless recipes and warm hospitality. Explore our menu and reserve your table." />
+  <title>The Royal Kitchen | A Taste of India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">A TABLE FULL OF STORIES · OPEN DAILY 12 PM – 11 PM</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="The Royal Kitchen home">
+      <span class="brand-mark">RK</span><span class="brand-copy"><strong>THE ROYAL KITCHEN</strong><small>INDIAN CUISINE · EST. 2024</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav">
+      <a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#experience">Experience</a><a href="#contact">Visit Us</a>
+      <a class="nav-cta" href="#reserve">Reserve a Table <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow light"><span></span> AN AUTHENTIC INDIAN DINING EXPERIENCE</p>
+        <h1>India, served<br><em>with soul.</em></h1>
+        <p class="hero-intro">From slow-cooked classics to fragrant spices, discover the warmth and wonder of India's rich culinary heritage.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#menu">Explore Our Menu <span>↗</span></a><a class="text-link light-link" href="#story">Discover our story <span>↓</span></a></div>
+      </div>
+      <div class="hero-note"><span>01 / 04</span><i></i><span>ROOTED IN TRADITION</span></div>
+      <div class="hero-vertical">CRAFTED WITH LOVE · SHARED WITH JOY</div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="intro-kicker reveal"><span class="eyebrow">A LITTLE ABOUT US</span><span class="line"></span><span class="number">01</span></div>
+      <div class="intro-grid">
+        <div class="intro-heading reveal"><h2>Good food.<br><em>Great memories.</em></h2><div class="ornament">✳</div></div>
+        <div class="intro-copy reveal"><p class="lead">Some flavours take you home. Some bring everyone together. At The Royal Kitchen, every plate is an invitation to experience the heart of India.</p><p>We honour recipes passed down through generations, source ingredients with care, and bring them to your table with a little royal flair. No shortcuts. Just honest cooking, bold flavour and generous hospitality.</p><a class="under-link" href="#experience">The story behind every plate <span>↗</span></a></div>
+      </div>
+      <div class="intro-photo reveal"><img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1800&q=85" alt="A traditional Indian thali served with a variety of dishes" loading="lazy"><div class="photo-caption"><span>THE ART OF INDIAN HOSPITALITY</span><span>MADE TO BE SHARED</span></div></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-top reveal"><div><span class="eyebrow">FROM OUR KITCHEN</span><h2>Flavours worth<br><em>gathering for.</em></h2></div><p>Familiar favourites and regional treasures, prepared fresh and served with love.</p></div>
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button class="active" data-filter="all">All dishes</button><button data-filter="starters">Starters</button><button data-filter="mains">Main course</button><button data-filter="breads">Breads & rice</button><button data-filter="desserts">Desserts</button>
+      </div>
+      <div class="dish-grid">
+        <article class="dish-card reveal" data-category="starters"><div class="dish-image"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85" alt="Golden crispy samosas" loading="lazy"><span class="dish-tag">GUEST FAVOURITE</span></div><div class="dish-info"><div><h3>Punjabi Samosa</h3><p>Flaky pastry, spiced potato & green peas</p></div><strong>₹180</strong></div></article>
+        <article class="dish-card reveal" data-category="starters"><div class="dish-image"><img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=900&q=85" alt="Paneer tikka with herbs and spices" loading="lazy"></div><div class="dish-info"><div><h3>Paneer Tikka</h3><p>Char-grilled cottage cheese, tandoori masala</p></div><strong>₹320</strong></div></article>
+        <article class="dish-card reveal" data-category="mains"><div class="dish-image"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=900&q=85" alt="Rich butter chicken curry" loading="lazy"><span class="dish-tag">CHEF'S SPECIAL</span></div><div class="dish-info"><div><h3>Butter Chicken</h3><p>Tandoor-kissed chicken in a velvety tomato gravy</p></div><strong>₹460</strong></div></article>
+        <article class="dish-card reveal" data-category="mains"><div class="dish-image"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=85" alt="Paneer butter masala curry" loading="lazy"></div><div class="dish-info"><div><h3>Paneer Butter Masala</h3><p>Soft paneer, tomato cream & warming spices</p></div><strong>₹380</strong></div></article>
+        <article class="dish-card reveal" data-category="breads"><div class="dish-image"><img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=85" alt="Freshly baked Indian naan bread" loading="lazy"></div><div class="dish-info"><div><h3>Butter Naan</h3><p>Soft tandoor-baked bread brushed with butter</p></div><strong>₹75</strong></div></article>
+        <article class="dish-card reveal" data-category="breads"><div class="dish-image"><img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=85" alt="Fragrant chicken biryani with spices" loading="lazy"><span class="dish-tag">SIGNATURE</span></div><div class="dish-info"><div><h3>Hyderabadi Dum Biryani</h3><p>Long-grain basmati, saffron & slow-cooked spices</p></div><strong>₹420</strong></div></article>
+        <article class="dish-card reveal" data-category="desserts"><div class="dish-image"><img src="https://images.unsplash.com/photo-1605197580239-6c4b7f1a6d5a?auto=format&fit=crop&w=900&q=85" alt="Traditional Indian gulab jamun dessert" loading="lazy"></div><div class="dish-info"><div><h3>Gulab Jamun</h3><p>Warm milk dumplings in cardamom syrup</p></div><strong>₹150</strong></div></article>
+        <article class="dish-card reveal" data-category="desserts"><div class="dish-image"><img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=900&q=85" alt="Creamy kulfi ice cream dessert" loading="lazy"></div><div class="dish-info"><div><h3>Malai Kulfi</h3><p>Traditional slow-reduced milk ice cream</p></div><strong>₹160</strong></div></article>
+      </div>
+      <p class="menu-footnote">A selection from our kitchen. Please inform our team of any dietary requirements or allergies.</p>
+    </section>
+
+    <section class="feature" id="experience">
+      <div class="feature-image"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1600&q=85" alt="Warm and welcoming restaurant dining room" loading="lazy"></div>
+      <div class="feature-panel"><span class="eyebrow light">MORE THAN A MEAL</span><h2>Come for the food.<br><em>Stay for the feeling.</em></h2><p>Thoughtful details, warm lighting, the aroma of the tandoor and a table waiting just for you. Make ordinary evenings feel a little more special.</p><a class="button button-outline" href="#reserve">Plan your visit <span>↗</span></a><div class="feature-index">02 <span>—</span> THE EXPERIENCE</div></div>
+    </section>
+
+    <section class="quote-section section-pad"><span class="quote-mark">“</span><blockquote class="reveal">The secret ingredient is always<br><em>the joy of sharing.</em></blockquote><span class="eyebrow">THE ROYAL KITCHEN PHILOSOPHY</span></section>
+
+    <section class="reserve-section section-pad" id="reserve">
+      <div class="reserve-copy reveal"><span class="eyebrow">YOUR TABLE IS WAITING</span><h2>Make it a<br><em>delicious occasion.</em></h2><p>Celebrating something special or simply craving a great meal? We would love to host you.</p><div class="reserve-detail"><span>CALL US</span><a href="tel:+919876543210">+91 98765 43210</a></div><div class="reserve-detail"><span>OPENING HOURS</span><strong>Every day · 12:00 PM – 11:00 PM</strong></div></div>
+      <form class="reservation-form reveal" id="reservation-form">
+        <span class="eyebrow">REQUEST A RESERVATION</span>
+        <div class="form-row"><label>Your name<input name="name" type="text" placeholder="Full name" required></label><label>Phone number<input name="phone" type="tel" placeholder="+91" required></label></div>
+        <div class="form-row"><label>Date<input name="date" type="date" required></label><label>Time<select name="time" required><option value="">Select time</option><option>12:00 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>7:00 PM</option><option>8:00 PM</option><option>9:00 PM</option><option>10:00 PM</option></select></label></div>
+        <label>Number of guests<select name="guests" required><option value="">Select guests</option><option>1 Guest</option><option>2 Guests</option><option>3 Guests</option><option>4 Guests</option><option>5 Guests</option><option>6 Guests</option><option>7+ Guests</option></select></label>
+        <label>Anything we should know? <span class="optional">(optional)</span><textarea name="notes" rows="3" placeholder="Special occasion, dietary needs..."></textarea></label>
+        <button class="button button-gold submit-button" type="submit">Send reservation request <span>↗</span></button><p class="form-note" id="form-note">Your request will open in WhatsApp for confirmation.</p>
+      </form>
+    </section>
+
+    <section class="visit-section" id="contact"><div class="visit-image"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1500&q=85" alt="Elegant restaurant table setting" loading="lazy"></div><div class="visit-card"><span class="eyebrow light">FIND YOUR WAY TO US</span><h2>Let's eat<br><em>together.</em></h2><p>THE ROYAL KITCHEN<br>MG Road, Bengaluru, Karnataka, India</p><a class="under-link light-link" href="https://www.google.com/maps/search/?api=1&query=restaurants+MG+Road+Bengaluru" target="_blank" rel="noopener">Get directions <span>↗</span></a><div class="visit-social"><a href="https://www.instagram.com/" target="_blank" rel="noopener">INSTAGRAM ↗</a><a href="tel:+919876543210">CALL US ↗</a></div></div></section>
+  </main>
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">RK</span><span class="brand-copy"><strong>THE ROYAL KITCHEN</strong><small>INDIAN CUISINE · EST. 2024</small></span></a><span>GOOD FOOD. GOOD COMPANY. GREAT MEMORIES.</span><span>© <span id="year"></span> THE ROYAL KITCHEN</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
